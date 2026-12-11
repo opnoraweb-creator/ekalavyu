@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0B120D">
 
-<title>EKALAVYU – DIGITAL YODHA | IT & Technology</title>
-<meta name="description" content="EKALAVYU DIGITAL YODHA is an IT startup based in Pali, Rajasthan. Website development, Android app development, software solutions and digital product development.">
-<meta name="keywords" content="EKALAVYU, Digital Yodha, Aegis Voice, DigiProfiles, Parshd, IT Company Pali Rajasthan, Website Development, Android App Development, Software Development, iStart Rajasthan">
+<title>EKALAVYU – DIGITAL YODHA | IT & Technology Startup</title>
+<meta name="description" content="EKALAVYU DIGITAL YODHA is an IT startup based in Pali, Rajasthan, working in website development, mobile app development, software and digital products.">
+<meta name="keywords" content="EKALAVYU, Digital Yodha, Aegis Voice, IT Startup Pali Rajasthan, Website Development, Android App Development, DigiProfiles, Parshd">
 <meta name="author" content="Manish Prajapat">
 <meta name="robots" content="index, follow">
 
@@ -48,7 +48,6 @@ body{
 
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-button,input,select,textarea{font:inherit}
 
 .container{width:min(1160px,92%);margin:auto}
 .section{padding:90px 0}
@@ -86,10 +85,13 @@ button,input,select,textarea{font:inherit}
   cursor:pointer;
   border:1px solid transparent;
 }
+
 .btn:hover{transform:translateY(-3px)}
 .btn-primary{background:linear-gradient(100deg,var(--green),var(--yellow));color:#07130A}
 .btn-outline{border-color:var(--border);color:white}
 .btn-outline:hover{border-color:var(--green);color:var(--green)}
+.btn-play{background:#fff;color:#111;border-color:#fff}
+.btn-play:hover{background:var(--yellow);border-color:var(--yellow);color:#111}
 
 .topbar{
   background:#101A11;
@@ -98,6 +100,7 @@ button,input,select,textarea{font:inherit}
   font-size:12px;
   padding:8px 0;
 }
+
 .topbar .container{
   display:flex;
   justify-content:space-between;
@@ -135,6 +138,7 @@ header{
   font-weight:600;
   color:#d5dfce;
 }
+
 .navlinks a:hover{color:var(--yellow)}
 
 .menu-btn{
@@ -147,10 +151,10 @@ header{
   font-size:20px;
 }
 
-/* HERO */
+/* HERO - NO AEGIS VOICE POSTER OR CONTENT HERE */
 
 .hero{
-  min-height:620px;
+  min-height:570px;
   display:flex;
   align-items:center;
   overflow:hidden;
@@ -159,21 +163,24 @@ header{
     radial-gradient(ellipse at 10% 85%,rgba(255,138,50,.10),transparent 40%);
 }
 
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  align-items:center;
-  gap:55px;
-  padding:85px 0;
+.hero-content{
+  max-width:900px;
+  padding:110px 0;
 }
 
 .hero h1{
-  font-size:clamp(43px,6.4vw,76px);
+  font-size:clamp(43px,7vw,82px);
   line-height:1.07;
   margin:20px 0;
+  max-width:850px;
 }
 
-.hero p{color:var(--muted);font-size:16px;max-width:590px}
+.hero p{
+  color:var(--muted);
+  font-size:16px;
+  max-width:700px;
+}
+
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}
 
@@ -186,29 +193,12 @@ header{
   color:#d3dfcb;
 }
 
-.hero-image{
-  padding:22px;
-  border-radius:25px;
-  background:linear-gradient(145deg,#1c3020,#101a11);
-  border:1px solid var(--border);
-  box-shadow:0 30px 90px #0005;
-}
-
-/* All images automatically fit their image boxes */
-
-.hero-image img{
-  width:100%;
-  height:390px;
-  object-fit:contain;
-  object-position:center;
-  border-radius:12px;
-}
-
 .trustbar{
   border-top:1px solid var(--border);
   border-bottom:1px solid var(--border);
   background:#101A11;
 }
+
 .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
 .trust-item{padding:21px 10px;border-right:1px solid var(--border)}
 .trust-item:last-child{border:0}
@@ -230,6 +220,7 @@ header{
   border-radius:18px;
   padding:28px;
 }
+
 .panel h3{font-size:23px;margin-bottom:12px}
 .panel p{font-size:14px;color:var(--muted);margin-bottom:12px}
 
@@ -257,10 +248,12 @@ header{
   border-radius:16px;
   transition:.25s;
 }
+
 .service-card:hover,.work-card:hover,.other-project:hover{
   transform:translateY(-5px);
   border-color:var(--green);
 }
+
 .service-icon{font-size:30px;margin-bottom:14px}
 .service-card h3{font-size:17px;margin-bottom:8px}
 .service-card p{font-size:12px;color:var(--muted)}
@@ -285,6 +278,7 @@ header{
   font-weight:700;
   cursor:pointer;
 }
+
 .category-btn.active,.category-btn:hover{
   background:var(--green);
   color:#07130A;
@@ -326,6 +320,7 @@ header{
   background:linear-gradient(135deg,#111d13,#191c10);
   border-block:1px solid var(--border);
 }
+
 .other-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 
 .other-project{
@@ -347,11 +342,12 @@ header{
   letter-spacing:2px;
   text-transform:uppercase;
 }
+
 .other-project h3{font-size:27px;margin:12px 0 7px}
 .other-project p{color:var(--muted);font-size:13px;margin-bottom:20px}
 .project-link{display:inline-flex;align-items:center;gap:9px;color:var(--yellow);font-weight:800;font-size:13px}
 
-/* AEGIS VOICE APP */
+/* AEGIS VOICE APP - POSTER ONLY HERE */
 
 .aegis-section{
   background:linear-gradient(130deg,#142419,#101810);
@@ -380,6 +376,7 @@ header{
   gap:11px;
   margin:23px 0;
 }
+
 .feature{
   background:#ffffff08;
   border:1px solid var(--border);
@@ -387,6 +384,7 @@ header{
   padding:14px;
   font-size:12px;
 }
+
 .feature strong{display:block;color:var(--yellow);margin-bottom:3px}
 
 /* ACHIEVEMENTS */
@@ -450,20 +448,33 @@ header{
 /* CONTACT */
 
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
 .contact-line{
   padding:14px 0;
   border-bottom:1px solid var(--border);
   font-size:13px;
   overflow-wrap:anywhere;
 }
+
 .contact-line strong{color:var(--yellow);margin-right:8px}
 .social-link{display:inline-flex;align-items:center;gap:9px}
 .social-link svg{width:20px;height:20px}
 
 /* FOOTER */
 
-footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:11px}
-footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer{
+  border-top:1px solid var(--border);
+  padding:28px 0;
+  color:var(--muted);
+  font-size:11px;
+}
+
+footer .container{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
 
 /* WHATSAPP */
 
@@ -488,6 +499,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
 
 @media(max-width:850px){
   .menu-btn{display:block}
+
   .navlinks{
     display:none;
     position:absolute;
@@ -500,22 +512,28 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     flex-direction:column;
     align-items:flex-start;
   }
+
   .navlinks.show{display:flex}
-  .hero-grid,.about-grid,.aegis-grid,.enquiry-grid{grid-template-columns:1fr}
+
+  .about-grid,.aegis-grid,.enquiry-grid{grid-template-columns:1fr}
   .hero{min-height:auto}
-  .hero-grid{padding:65px 0}
-  .hero-image{max-width:540px;margin:auto}
+  .hero-content{padding:85px 0}
   .services-grid,.work-grid{grid-template-columns:repeat(2,1fr)}
 }
 
 @media(max-width:560px){
   .section{padding:65px 0}
-  .services-grid,.work-grid,.achievement-grid,.contact-grid,.other-grid{grid-template-columns:1fr}
+
+  .services-grid,.work-grid,.achievement-grid,
+  .contact-grid,.other-grid{grid-template-columns:1fr}
+
   .feature-grid,.form-grid{grid-template-columns:1fr}
   .field.full{grid-column:auto}
+
   .trust-item{padding:15px 5px}
   .trust-item strong{font-size:12px}
   .trust-item span{font-size:9px}
+
   .hero h1{font-size:44px}
   .founder-img{height:290px}
   .aegis-poster{height:400px}
@@ -534,6 +552,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
 
 <header>
   <nav class="nav container">
+
     <a class="brand" href="#home">
       <img src="assets/logo/logo.png" alt="EKALAVYU Logo">
       <div>
@@ -554,24 +573,33 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
       <a href="#enquiry">Enquiry</a>
       <a href="#contact">Contact</a>
     </div>
+
   </nav>
 </header>
 
 <main>
 
+<!-- HERO: EKALAVYU INTRODUCTION ONLY -->
+
 <section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
+  <div class="container">
+    <div class="hero-content">
+
       <div class="eyebrow">Independent IT & Technology Startup</div>
-      <h1>Building The <span class="gradient">Digital Future.</span></h1>
+
+      <h1>
+        Building The <span class="gradient">Digital Future.</span>
+      </h1>
+
       <p>
-        We transform ideas into digital products.
         EKALAVYU – DIGITAL YODHA works in website development,
         mobile app development, software solutions and technology innovation.
+        We transform ideas into practical digital products through creativity
+        and technology.
       </p>
 
       <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">Explore Our Work ↗</a>
+        <a href="#services" class="btn btn-primary">Explore Our Services ↗</a>
         <a href="#enquiry" class="btn btn-outline">Start Your Project</a>
       </div>
 
@@ -581,40 +609,37 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
         <span class="tag">Software Solutions</span>
         <span class="tag">PWA Development</span>
       </div>
-    </div>
 
-    <div class="hero-image">
-      <img src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App Poster">
-      <div style="padding:14px 5px 3px">
-        <div class="eyebrow">Featured Product</div>
-        <h3 style="margin-top:5px">Aegis Voice</h3>
-        <p class="muted" style="font-size:12px">
-          An emergency safety application developed by EKALAVYU.
-        </p>
-      </div>
     </div>
   </div>
 </section>
 
 <div class="trustbar">
   <div class="container trust-grid">
+
     <div class="trust-item">
       <strong>iStart Rajasthan</strong>
       <span>Registered Startup</span>
     </div>
+
     <div class="trust-item">
       <strong>MSME Registered</strong>
       <span>Business Registration</span>
     </div>
+
     <div class="trust-item">
       <strong>Pali, Rajasthan</strong>
       <span>India</span>
     </div>
+
   </div>
 </div>
 
+<!-- ABOUT -->
+
 <section class="section" id="about">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Know Our Startup</div>
       <h2>About <span class="gradient">EKALAVYU</span></h2>
@@ -622,17 +647,21 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="about-grid">
+
       <div class="panel">
         <h3>Who We Are</h3>
+
         <p>
           EKALAVYU – DIGITAL YODHA is an IT startup based in Pali,
           Rajasthan. We focus on developing websites, mobile applications,
           software and digital products.
         </p>
+
         <p>
           Our vision is to turn practical ideas into technology-driven
           solutions through innovation, development and continuous improvement.
         </p>
+
         <div class="info-row"><span>Startup Name:</span> EKALAVYU – DIGITAL YODHA</div>
         <div class="info-row"><span>Location:</span> Pali, Rajasthan, India</div>
         <div class="info-row"><span>Startup Recognition:</span> iStart Rajasthan</div>
@@ -642,17 +671,22 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
 
       <div class="panel">
         <img class="founder-img" src="assets/startup/founder.jpg" alt="Manish Prajapat – Founder">
+
         <div class="eyebrow">Founder & Developer</div>
         <h3 style="margin-top:7px">Manish Prajapat</h3>
         <p>Founder – EKALAVYU DIGITAL YODHA</p>
         <p>Pali, Rajasthan, India</p>
       </div>
+
     </div>
   </div>
 </section>
 
+<!-- SERVICES -->
+
 <section class="section" id="services">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Our Expertise</div>
       <h2>IT & <span class="gradient">Development Services</span></h2>
@@ -660,6 +694,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="services-grid">
+
       <article class="service-card">
         <div class="service-icon">🌐</div>
         <h3>Website Development</h3>
@@ -695,12 +730,16 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
         <h3>Firebase & Cloud Solutions</h3>
         <p>Cloud-connected application features, authentication and database integrations.</p>
       </article>
+
     </div>
   </div>
 </section>
 
+<!-- OUR WORK -->
+
 <section class="section" id="work">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Our Portfolio</div>
       <h2>Explore Our <span class="gradient">Work</span></h2>
@@ -716,21 +755,28 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="work-grid">
+
       <article class="work-card" data-category="apps digital">
-        <img src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App">
         <div class="work-content">
           <small>Mobile App · Digital Product</small>
           <h3>Aegis Voice</h3>
           <p>Voice-activated emergency safety application developed by EKALAVYU.</p>
-          <a href="aegis-voice.html" class="btn btn-outline" style="margin-top:15px">View Project ↗</a>
+
+          <a href="#aegis" class="btn btn-outline" style="margin-top:15px">
+            View Project ↗
+          </a>
         </div>
       </article>
+
     </div>
   </div>
 </section>
 
+<!-- OTHER PROJECTS -->
+
 <section class="section other-projects" id="other-projects">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Our Digital Ecosystem</div>
       <h2>Our <span class="gradient">Other Projects</span></h2>
@@ -738,6 +784,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="other-grid">
+
       <a class="other-project" href="https://digiprofiles.in/" target="_blank" rel="noopener">
         <div>
           <div class="project-label">Digital Platform</div>
@@ -755,47 +802,108 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
         </div>
         <div class="project-link">Visit Parshd.in ↗</div>
       </a>
+
     </div>
   </div>
 </section>
+
+<!-- AEGIS VOICE: POSTER APPEARS ONLY HERE -->
 
 <section class="section aegis-section" id="aegis">
-  <div class="container aegis-grid">
-    <div>
-      <img class="aegis-poster" src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App Poster">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Our Featured Innovation</div>
+      <h2>Aegis <span class="gradient">Voice App</span></h2>
+      <p>Explore our emergency safety application.</p>
     </div>
 
-    <div>
-      <div class="eyebrow">Our Featured Innovation</div>
-      <h2 style="font-size:clamp(34px,5vw,48px);margin:12px 0">
-        Aegis <span class="gradient">Voice App</span>
-      </h2>
+    <div class="aegis-grid">
 
-      <p class="muted">
-        Aegis Voice is an emergency safety application developed by EKALAVYU.
-        The project focuses on voice-based emergency activation and
-        safety-oriented mobile technology.
-      </p>
-
-      <div class="feature-grid">
-        <div class="feature"><strong>Voice Activation</strong>Voice-based trigger functionality</div>
-        <div class="feature"><strong>Emergency SOS</strong>Emergency assistance workflow</div>
-        <div class="feature"><strong>Location</strong>Location-related safety features</div>
-        <div class="feature"><strong>Emergency Contacts</strong>Contact management</div>
-        <div class="feature"><strong>Evidence Security</strong>Evidence-related functionality</div>
-        <div class="feature"><strong>Safety Technology</strong>Digital safety platform</div>
+      <div>
+        <img
+          class="aegis-poster"
+          src="assets/screenshots/app-poster.jpg"
+          alt="Aegis Voice App Poster"
+          loading="lazy">
       </div>
 
-      <div class="hero-actions">
-        <a href="aegis-voice.html" class="btn btn-primary">Explore Aegis Voice ↗</a>
-        <a href="aegis-voice-help.html" class="btn btn-outline">App Help & Support</a>
+      <div>
+
+        <h2 style="font-size:clamp(34px,5vw,48px);margin:12px 0">
+          Aegis <span class="gradient">Voice App</span>
+        </h2>
+
+        <p class="muted">
+          Aegis Voice is an emergency safety application developed by EKALAVYU.
+          The project focuses on voice-based emergency activation and
+          safety-oriented mobile technology.
+        </p>
+
+        <div class="feature-grid">
+
+          <div class="feature">
+            <strong>Voice Activation</strong>
+            Voice-based trigger functionality
+          </div>
+
+          <div class="feature">
+            <strong>Emergency SOS</strong>
+            Emergency assistance workflow
+          </div>
+
+          <div class="feature">
+            <strong>Location</strong>
+            Location-related safety features
+          </div>
+
+          <div class="feature">
+            <strong>Emergency Contacts</strong>
+            Contact management
+          </div>
+
+          <div class="feature">
+            <strong>Evidence Security</strong>
+            Evidence-related functionality
+          </div>
+
+          <div class="feature">
+            <strong>Safety Technology</strong>
+            Digital safety platform
+          </div>
+
+        </div>
+
+        <div class="hero-actions">
+
+          <a href="aegis-voice.html" class="btn btn-primary">
+            Explore Aegis Voice ↗
+          </a>
+
+          <a href="aegis-voice-help.html" class="btn btn-outline">
+            App Help & Support
+          </a>
+
+          <a
+            href="https://play.google.com/store/apps/details?id=com.aegisvoice.app"
+            class="btn btn-play"
+            target="_blank"
+            rel="noopener">
+            ▶ Get it on Google Play
+          </a>
+
+        </div>
+
       </div>
     </div>
   </div>
 </section>
+
+<!-- ACHIEVEMENTS -->
 
 <section class="section" id="achievements">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Recognition & Milestones</div>
       <h2>Our <span class="gradient">Achievements</span></h2>
@@ -803,23 +911,34 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="achievement-grid">
+
       <div class="achievement">
         <h3>iStart Rajasthan</h3>
         <p>EKALAVYU is registered with iStart Rajasthan.</p>
-        <img src="assets/certificates/istart-registration.jpg" alt="iStart Rajasthan Registration" loading="lazy">
+        <img
+          src="assets/certificates/istart-registration.jpg"
+          alt="iStart Rajasthan Registration"
+          loading="lazy">
       </div>
 
       <div class="achievement">
         <h3>Aegis Voice – Bronze Rating</h3>
         <p>Aegis Voice received a Bronze rating with 44%, as shared by the startup.</p>
-        <img src="assets/certificates/qrate-bronze.jpg" alt="Aegis Voice Bronze Rating" loading="lazy">
+        <img
+          src="assets/certificates/qrate-bronze.jpg"
+          alt="Aegis Voice Bronze Rating"
+          loading="lazy">
       </div>
+
     </div>
   </div>
 </section>
 
+<!-- ENQUIRY -->
+
 <section class="section enquiry" id="enquiry">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Let's Build Something</div>
       <h2>Start Your <span class="gradient">Project</span></h2>
@@ -827,8 +946,10 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="enquiry-grid">
+
       <div>
         <h3 style="font-size:25px;margin-bottom:12px">Have a Digital Idea?</h3>
+
         <p class="muted" style="font-size:14px">
           Tell us about your project. Whether it is a website,
           Android application, software or a digital product,
@@ -841,8 +962,11 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
       </div>
 
       <div class="panel">
+
         <form id="projectForm">
+
           <div class="form-grid">
+
             <div class="field">
               <label for="customerName">Your Name *</label>
               <input id="customerName" required placeholder="Enter your name">
@@ -885,19 +1009,28 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
             </div>
 
             <div class="field full">
-              <button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp ↗</button>
+              <button class="btn btn-primary" type="submit">
+                Send Enquiry on WhatsApp ↗
+              </button>
             </div>
-          </div>
 
-          <p class="form-note">Your enquiry will open in WhatsApp. Please review and send the message there.</p>
+          </div>
         </form>
+
+        <p class="form-note">
+          Your enquiry will open in WhatsApp. Please review and send the message there.
+        </p>
+
       </div>
     </div>
   </div>
 </section>
 
+<!-- CONTACT -->
+
 <section class="section" id="contact">
   <div class="container">
+
     <div class="section-head">
       <div class="eyebrow">Connect With Us</div>
       <h2>Help & <span class="gradient">Contact</span></h2>
@@ -905,6 +1038,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
     </div>
 
     <div class="contact-grid">
+
       <div class="panel">
         <h3>Contact Information</h3>
 
@@ -924,7 +1058,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
 
         <div class="contact-line">
           <a href="https://wa.me/918114434063" target="_blank" rel="noopener">
-            <strong>WhatsApp:</strong>8114434063 ↗
+            <strong>WhatsApp:</strong> 8114434063 ↗
           </a>
         </div>
 
@@ -938,10 +1072,12 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
             Instagram: @opnora.web ↗
           </a>
         </div>
+
       </div>
 
       <div class="panel">
         <h3>Help & Support</h3>
+
         <p>Need assistance with Aegis Voice or want to know more about our digital products?</p>
 
         <div class="hero-actions">
@@ -953,6 +1089,7 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
         <p style="margin-top:20px;font-size:12px">
           For general project enquiries, use the Project Enquiry form above.
         </p>
+
       </div>
     </div>
   </div>
@@ -971,10 +1108,12 @@ footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:
 <a class="float-wa" href="https://wa.me/918114434063" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
 
 <script>
+
 /* PORTFOLIO FILTER */
 
 document.querySelectorAll(".category-btn").forEach(button => {
   button.addEventListener("click", () => {
+
     document.querySelectorAll(".category-btn").forEach(b => b.classList.remove("active"));
     button.classList.add("active");
 
@@ -982,6 +1121,7 @@ document.querySelectorAll(".category-btn").forEach(button => {
 
     document.querySelectorAll(".work-card").forEach(card => {
       const categories = card.dataset.category.split(" ");
+
       card.style.display =
         filter === "all" || categories.includes(filter) ? "" : "none";
     });
@@ -1003,6 +1143,7 @@ document.querySelectorAll(".navlinks a").forEach(link => {
 /* PROJECT ENQUIRY TO WHATSAPP */
 
 document.getElementById("projectForm").addEventListener("submit", event => {
+
   event.preventDefault();
 
   const name = document.getElementById("customerName").value.trim();
@@ -1027,12 +1168,14 @@ ${details}
 Please contact me regarding this project.`;
 
   const url = "https://wa.me/918114434063?text=" + encodeURIComponent(message);
+
   window.open(url, "_blank");
 });
 
 /* CURRENT YEAR */
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
 </script>
 
 </body>

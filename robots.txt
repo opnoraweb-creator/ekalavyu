@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ekalavyu.digiprofiles.in/sitemap.xml
+Sitemap: https://ekalavyu-startup-pali.digiprofiles.in/sitemap.xml

@@ -6,7 +6,6 @@
 <meta name="theme-color" content="#0B120D">
 
 <title>EKALAVYU – DIGITAL YODHA | IT & Technology</title>
-
 <meta name="description" content="EKALAVYU DIGITAL YODHA is an IT startup based in Pali, Rajasthan. Website development, Android app development, software solutions and digital product development.">
 <meta name="keywords" content="EKALAVYU, Digital Yodha, Aegis Voice, DigiProfiles, Parshd, IT Company Pali Rajasthan, Website Development, Android App Development, Software Development, iStart Rajasthan">
 <meta name="author" content="Manish Prajapat">
@@ -15,10 +14,10 @@
 <meta property="og:title" content="EKALAVYU – DIGITAL YODHA">
 <meta property="og:description" content="Building Digital Products. Creating Technology Solutions.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/images/logo/logo.png">
+<meta property="og:image" content="assets/screenshots/app-poster.jpg">
 
-<link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="assets/images/logo/logo.png">
+<link rel="icon" type="image/png" href="assets/logo/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo/logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,11 +37,7 @@
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:90px;
-}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 
 body{
   font-family:Inter,Arial,sans-serif;
@@ -55,13 +50,8 @@ a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 button,input,select,textarea{font:inherit}
 
-.container{
-  width:min(1160px,92%);
-  margin:auto;
-}
-
+.container{width:min(1160px,92%);margin:auto}
 .section{padding:90px 0}
-
 .muted{color:var(--muted)}
 
 .eyebrow{
@@ -79,22 +69,9 @@ button,input,select,textarea{font:inherit}
   color:transparent;
 }
 
-.section-head{
-  text-align:center;
-  margin-bottom:48px;
-}
-
-.section-head h2{
-  font-size:clamp(29px,4vw,43px);
-  line-height:1.2;
-  margin:12px 0;
-}
-
-.section-head p{
-  max-width:650px;
-  margin:auto;
-  color:var(--muted);
-}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head h2{font-size:clamp(29px,4vw,43px);line-height:1.2;margin:12px 0}
+.section-head p{max-width:650px;margin:auto;color:var(--muted)}
 
 .btn{
   display:inline-flex;
@@ -109,30 +86,10 @@ button,input,select,textarea{font:inherit}
   cursor:pointer;
   border:1px solid transparent;
 }
-
 .btn:hover{transform:translateY(-3px)}
-
-.btn-primary{
-  background:linear-gradient(100deg,var(--green),var(--yellow));
-  color:#07130A;
-}
-
-.btn-orange{
-  background:var(--orange);
-  color:#211006;
-}
-
-.btn-outline{
-  border-color:var(--border);
-  color:white;
-}
-
-.btn-outline:hover{
-  border-color:var(--green);
-  color:var(--green);
-}
-
-/* TOP BAR */
+.btn-primary{background:linear-gradient(100deg,var(--green),var(--yellow));color:#07130A}
+.btn-outline{border-color:var(--border);color:white}
+.btn-outline:hover{border-color:var(--green);color:var(--green)}
 
 .topbar{
   background:#101A11;
@@ -141,15 +98,12 @@ button,input,select,textarea{font:inherit}
   font-size:12px;
   padding:8px 0;
 }
-
 .topbar .container{
   display:flex;
   justify-content:space-between;
   gap:10px;
   flex-wrap:wrap;
 }
-
-/* HEADER */
 
 header{
   position:sticky;
@@ -168,31 +122,10 @@ header{
   gap:20px;
 }
 
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand img{
-  width:47px;
-  height:47px;
-  object-fit:contain;
-  border-radius:10px;
-}
-
-.brand strong{
-  font-size:19px;
-  letter-spacing:1px;
-  display:block;
-}
-
-.brand small{
-  font-size:9px;
-  letter-spacing:3px;
-  color:var(--yellow);
-  display:block;
-}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:47px;height:47px;object-fit:contain;border-radius:10px}
+.brand strong{font-size:19px;letter-spacing:1px;display:block}
+.brand small{font-size:9px;letter-spacing:3px;color:var(--yellow);display:block}
 
 .navlinks{
   display:flex;
@@ -202,7 +135,6 @@ header{
   font-weight:600;
   color:#d5dfce;
 }
-
 .navlinks a:hover{color:var(--yellow)}
 
 .menu-btn{
@@ -241,25 +173,9 @@ header{
   margin:20px 0;
 }
 
-.hero p{
-  color:var(--muted);
-  font-size:16px;
-  max-width:590px;
-}
-
-.hero-actions{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:30px;
-}
-
-.hero-tags{
-  display:flex;
-  gap:9px;
-  flex-wrap:wrap;
-  margin-top:28px;
-}
+.hero p{color:var(--muted);font-size:16px;max-width:590px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}
 
 .tag{
   border:1px solid var(--border);
@@ -278,44 +194,26 @@ header{
   box-shadow:0 30px 90px #0005;
 }
 
+/* All images automatically fit their image boxes */
+
 .hero-image img{
   width:100%;
-  max-height:420px;
+  height:390px;
   object-fit:contain;
+  object-position:center;
   border-radius:12px;
 }
-
-/* TRUST STRIP */
 
 .trustbar{
   border-top:1px solid var(--border);
   border-bottom:1px solid var(--border);
   background:#101A11;
 }
-
-.trust-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  text-align:center;
-}
-
-.trust-item{
-  padding:21px 10px;
-  border-right:1px solid var(--border);
-}
-
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.trust-item{padding:21px 10px;border-right:1px solid var(--border)}
 .trust-item:last-child{border:0}
-
-.trust-item strong{
-  display:block;
-  color:var(--yellow);
-  font-size:14px;
-}
-
-.trust-item span{
-  font-size:11px;
-  color:var(--muted);
-}
+.trust-item strong{display:block;color:var(--yellow);font-size:14px}
+.trust-item span{font-size:11px;color:var(--muted)}
 
 /* ABOUT */
 
@@ -332,45 +230,25 @@ header{
   border-radius:18px;
   padding:28px;
 }
-
-.panel h3{
-  font-size:23px;
-  margin-bottom:12px;
-}
-
-.panel p{
-  font-size:14px;
-  color:var(--muted);
-  margin-bottom:12px;
-}
+.panel h3{font-size:23px;margin-bottom:12px}
+.panel p{font-size:14px;color:var(--muted);margin-bottom:12px}
 
 .founder-img{
   width:100%;
   height:350px;
-  object-fit:cover;
-  background:#172319;
+  object-fit:contain;
+  object-position:center;
+  background:#101a11;
   border-radius:13px;
   margin-bottom:18px;
 }
 
-.info-row{
-  padding:10px 0;
-  border-bottom:1px solid var(--border);
-  font-size:13px;
-}
-
-.info-row span{
-  color:var(--green);
-  font-weight:700;
-}
+.info-row{padding:10px 0;border-bottom:1px solid var(--border);font-size:13px}
+.info-row span{color:var(--green);font-weight:700}
 
 /* SERVICES */
 
-.services-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
-}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 
 .service-card{
   padding:25px;
@@ -379,28 +257,13 @@ header{
   border-radius:16px;
   transition:.25s;
 }
-
-.service-card:hover,
-.work-card:hover,
-.other-project:hover{
+.service-card:hover,.work-card:hover,.other-project:hover{
   transform:translateY(-5px);
   border-color:var(--green);
 }
-
-.service-icon{
-  font-size:30px;
-  margin-bottom:14px;
-}
-
-.service-card h3{
-  font-size:17px;
-  margin-bottom:8px;
-}
-
-.service-card p{
-  font-size:12px;
-  color:var(--muted);
-}
+.service-icon{font-size:30px;margin-bottom:14px}
+.service-card h3{font-size:17px;margin-bottom:8px}
+.service-card p{font-size:12px;color:var(--muted)}
 
 /* PORTFOLIO */
 
@@ -422,19 +285,13 @@ header{
   font-weight:700;
   cursor:pointer;
 }
-
-.category-btn.active,
-.category-btn:hover{
+.category-btn.active,.category-btn:hover{
   background:var(--green);
   color:#07130A;
   border-color:var(--green);
 }
 
-.work-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 
 .work-card{
   background:var(--card);
@@ -446,13 +303,13 @@ header{
 
 .work-card img{
   width:100%;
-  height:215px;
-  object-fit:cover;
+  height:230px;
+  object-fit:contain;
+  object-position:center;
   background:#101a11;
 }
 
 .work-content{padding:20px}
-
 .work-content small{
   color:var(--yellow);
   font-size:10px;
@@ -460,16 +317,8 @@ header{
   text-transform:uppercase;
   letter-spacing:1px;
 }
-
-.work-content h3{
-  font-size:18px;
-  margin:7px 0;
-}
-
-.work-content p{
-  font-size:12px;
-  color:var(--muted);
-}
+.work-content h3{font-size:18px;margin:7px 0}
+.work-content p{font-size:12px;color:var(--muted)}
 
 /* OTHER PROJECTS */
 
@@ -477,12 +326,7 @@ header{
   background:linear-gradient(135deg,#111d13,#191c10);
   border-block:1px solid var(--border);
 }
-
-.other-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:20px;
-}
+.other-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 
 .other-project{
   display:flex;
@@ -503,28 +347,11 @@ header{
   letter-spacing:2px;
   text-transform:uppercase;
 }
+.other-project h3{font-size:27px;margin:12px 0 7px}
+.other-project p{color:var(--muted);font-size:13px;margin-bottom:20px}
+.project-link{display:inline-flex;align-items:center;gap:9px;color:var(--yellow);font-weight:800;font-size:13px}
 
-.other-project h3{
-  font-size:27px;
-  margin:12px 0 7px;
-}
-
-.other-project p{
-  color:var(--muted);
-  font-size:13px;
-  margin-bottom:20px;
-}
-
-.project-link{
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  color:var(--yellow);
-  font-weight:800;
-  font-size:13px;
-}
-
-/* AEGIS */
+/* AEGIS VOICE APP */
 
 .aegis-section{
   background:linear-gradient(130deg,#142419,#101810);
@@ -540,8 +367,9 @@ header{
 
 .aegis-poster{
   width:100%;
-  max-height:560px;
+  height:520px;
   object-fit:contain;
+  object-position:center;
   border-radius:15px;
   background:#090f0b;
 }
@@ -552,7 +380,6 @@ header{
   gap:11px;
   margin:23px 0;
 }
-
 .feature{
   background:#ffffff08;
   border:1px solid var(--border);
@@ -560,53 +387,11 @@ header{
   padding:14px;
   font-size:12px;
 }
-
-.feature strong{
-  display:block;
-  color:var(--yellow);
-  margin-bottom:3px;
-}
-
-/* SCREENSHOTS */
-
-.gallery{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
-}
-
-.shot{
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:14px;
-  overflow:hidden;
-}
-
-.shot img{
-  width:100%;
-  height:290px;
-  object-fit:contain;
-  background:#050a06;
-  cursor:zoom-in;
-}
-
-.shot-info{padding:14px}
-
-.shot-info h3{font-size:13px}
-
-.shot-info p{
-  font-size:11px;
-  color:var(--muted);
-  margin-top:3px;
-}
+.feature strong{display:block;color:var(--yellow);margin-bottom:3px}
 
 /* ACHIEVEMENTS */
 
-.achievement-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
-}
+.achievement-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 
 .achievement{
   background:var(--card);
@@ -615,20 +400,14 @@ header{
   padding:23px;
 }
 
-.achievement h3{
-  font-size:18px;
-  margin-bottom:8px;
-}
-
-.achievement p{
-  font-size:13px;
-  color:var(--muted);
-}
+.achievement h3{font-size:18px;margin-bottom:8px}
+.achievement p{font-size:13px;color:var(--muted)}
 
 .achievement img{
   width:100%;
-  height:250px;
+  height:280px;
   object-fit:contain;
+  object-position:center;
   background:#080f09;
   border-radius:10px;
   margin-top:15px;
@@ -648,29 +427,12 @@ header{
   align-items:start;
 }
 
-.form-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-}
-
-.field{
-  display:flex;
-  flex-direction:column;
-  gap:7px;
-}
-
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px}
 .field.full{grid-column:1/-1}
+.field label{font-size:11px;color:#d0ddc9;font-weight:700}
 
-.field label{
-  font-size:11px;
-  color:#d0ddc9;
-  font-weight:700;
-}
-
-.field input,
-.field select,
-.field textarea{
+.field input,.field select,.field textarea{
   width:100%;
   padding:13px;
   background:#0a130b;
@@ -680,73 +442,30 @@ header{
   outline:none;
 }
 
-.field input:focus,
-.field select:focus,
-.field textarea:focus{
-  border-color:var(--green);
-}
-
-.field textarea{
-  min-height:120px;
-  resize:vertical;
-}
-
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}
+.field textarea{min-height:120px;resize:vertical}
 .field select option{background:#101a11}
-
-.form-note{
-  font-size:11px;
-  color:var(--muted);
-  margin-top:12px;
-}
+.form-note{font-size:11px;color:var(--muted);margin-top:12px}
 
 /* CONTACT */
 
-.contact-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-}
-
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact-line{
   padding:14px 0;
   border-bottom:1px solid var(--border);
   font-size:13px;
   overflow-wrap:anywhere;
 }
-
-.contact-line strong{
-  color:var(--yellow);
-  margin-right:8px;
-}
-
-.social-link{
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-}
-
-.social-link svg{
-  width:20px;
-  height:20px;
-}
+.contact-line strong{color:var(--yellow);margin-right:8px}
+.social-link{display:inline-flex;align-items:center;gap:9px}
+.social-link svg{width:20px;height:20px}
 
 /* FOOTER */
 
-footer{
-  border-top:1px solid var(--border);
-  padding:28px 0;
-  color:var(--muted);
-  font-size:11px;
-}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:11px}
+footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
-footer .container{
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-}
-
-/* WHATSAPP FLOAT */
+/* WHATSAPP */
 
 .float-wa{
   position:fixed;
@@ -765,43 +484,10 @@ footer .container{
   box-shadow:0 7px 25px #0007;
 }
 
-/* IMAGE PREVIEW */
-
-.lightbox{
-  position:fixed;
-  inset:0;
-  background:#000e;
-  z-index:300;
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:20px;
-}
-
-.lightbox img{
-  max-width:95vw;
-  max-height:88vh;
-  object-fit:contain;
-}
-
-.lightbox button{
-  position:absolute;
-  top:20px;
-  right:25px;
-  width:42px;
-  height:42px;
-  border:0;
-  border-radius:50%;
-  font-size:25px;
-  cursor:pointer;
-}
-
 /* RESPONSIVE */
 
 @media(max-width:850px){
-
   .menu-btn{display:block}
-
   .navlinks{
     display:none;
     position:absolute;
@@ -814,70 +500,30 @@ footer .container{
     flex-direction:column;
     align-items:flex-start;
   }
-
   .navlinks.show{display:flex}
-
-  .hero-grid,
-  .about-grid,
-  .aegis-grid,
-  .enquiry-grid{
-    grid-template-columns:1fr;
-  }
-
+  .hero-grid,.about-grid,.aegis-grid,.enquiry-grid{grid-template-columns:1fr}
   .hero{min-height:auto}
-
   .hero-grid{padding:65px 0}
-
-  .hero-image{
-    max-width:540px;
-    margin:auto;
-  }
-
-  .services-grid,
-  .work-grid,
-  .gallery{
-    grid-template-columns:repeat(2,1fr);
-  }
+  .hero-image{max-width:540px;margin:auto}
+  .services-grid,.work-grid{grid-template-columns:repeat(2,1fr)}
 }
 
 @media(max-width:560px){
-
   .section{padding:65px 0}
-
-  .services-grid,
-  .work-grid,
-  .gallery,
-  .achievement-grid,
-  .contact-grid,
-  .other-grid{
-    grid-template-columns:1fr;
-  }
-
-  .feature-grid,
-  .form-grid{
-    grid-template-columns:1fr;
-  }
-
+  .services-grid,.work-grid,.achievement-grid,.contact-grid,.other-grid{grid-template-columns:1fr}
+  .feature-grid,.form-grid{grid-template-columns:1fr}
   .field.full{grid-column:auto}
-
   .trust-item{padding:15px 5px}
-
   .trust-item strong{font-size:12px}
-
   .trust-item span{font-size:9px}
-
   .hero h1{font-size:44px}
-
-  .shot img{height:310px}
-
   .founder-img{height:290px}
+  .aegis-poster{height:400px}
 }
 </style>
 </head>
 
 <body>
-
-<!-- TOP BAR -->
 
 <div class="topbar">
   <div class="container">
@@ -886,13 +532,10 @@ footer .container{
   </div>
 </div>
 
-<!-- HEADER -->
-
 <header>
   <nav class="nav container">
-
     <a class="brand" href="#home">
-      <img src="assets/images/logo/logo.png" alt="EKALAVYU Logo">
+      <img src="assets/logo/logo.png" alt="EKALAVYU Logo">
       <div>
         <strong>EKALAVYU</strong>
         <small>DIGITAL YODHA</small>
@@ -911,25 +554,16 @@ footer .container{
       <a href="#enquiry">Enquiry</a>
       <a href="#contact">Contact</a>
     </div>
-
   </nav>
 </header>
 
 <main>
 
-<!-- HERO -->
-
 <section class="hero" id="home">
   <div class="container hero-grid">
-
     <div>
       <div class="eyebrow">Independent IT & Technology Startup</div>
-
-      <h1>
-        Building The
-        <span class="gradient">Digital Future.</span>
-      </h1>
-
+      <h1>Building The <span class="gradient">Digital Future.</span></h1>
       <p>
         We transform ideas into digital products.
         EKALAVYU – DIGITAL YODHA works in website development,
@@ -950,12 +584,7 @@ footer .container{
     </div>
 
     <div class="hero-image">
-      <img
-        src="assets/images/apps/aegis-voice/poster.jpg"
-        alt="Aegis Voice – EKALAVYU Product"
-        onerror="this.style.display='none'"
-      >
-
+      <img src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App Poster">
       <div style="padding:14px 5px 3px">
         <div class="eyebrow">Featured Product</div>
         <h3 style="margin-top:5px">Aegis Voice</h3>
@@ -964,63 +593,46 @@ footer .container{
         </p>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- TRUST -->
-
 <div class="trustbar">
   <div class="container trust-grid">
-
     <div class="trust-item">
       <strong>iStart Rajasthan</strong>
       <span>Registered Startup</span>
     </div>
-
     <div class="trust-item">
       <strong>MSME Registered</strong>
       <span>Business Registration</span>
     </div>
-
     <div class="trust-item">
       <strong>Pali, Rajasthan</strong>
       <span>India</span>
     </div>
-
   </div>
 </div>
 
-<!-- ABOUT -->
-
 <section class="section" id="about">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Know Our Startup</div>
       <h2>About <span class="gradient">EKALAVYU</span></h2>
-      <p>
-        Technology, creativity and innovation come together
-        to build useful digital solutions.
-      </p>
+      <p>Technology, creativity and innovation come together to build useful digital solutions.</p>
     </div>
 
     <div class="about-grid">
-
       <div class="panel">
         <h3>Who We Are</h3>
-
         <p>
           EKALAVYU – DIGITAL YODHA is an IT startup based in Pali,
           Rajasthan. We focus on developing websites, mobile applications,
           software and digital products.
         </p>
-
         <p>
           Our vision is to turn practical ideas into technology-driven
           solutions through innovation, development and continuous improvement.
         </p>
-
         <div class="info-row"><span>Startup Name:</span> EKALAVYU – DIGITAL YODHA</div>
         <div class="info-row"><span>Location:</span> Pali, Rajasthan, India</div>
         <div class="info-row"><span>Startup Recognition:</span> iStart Rajasthan</div>
@@ -1029,41 +641,25 @@ footer .container{
       </div>
 
       <div class="panel">
-
-        <img
-          class="founder-img"
-          src="assets/images/startup/owner.jpg"
-          alt="Manish Prajapat – Founder"
-          onerror="this.src='assets/images/startup/founder.jpg'"
-        >
-
+        <img class="founder-img" src="assets/startup/founder.jpg" alt="Manish Prajapat – Founder">
         <div class="eyebrow">Founder & Developer</div>
         <h3 style="margin-top:7px">Manish Prajapat</h3>
         <p>Founder – EKALAVYU DIGITAL YODHA</p>
         <p>Pali, Rajasthan, India</p>
-
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
-
 <section class="section" id="services">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Our Expertise</div>
       <h2>IT & <span class="gradient">Development Services</span></h2>
-      <p>
-        Technology services focused on building modern digital
-        experiences and products.
-      </p>
+      <p>Technology services focused on building modern digital experiences and products.</p>
     </div>
 
     <div class="services-grid">
-
       <article class="service-card">
         <div class="service-icon">🌐</div>
         <h3>Website Development</h3>
@@ -1099,23 +695,19 @@ footer .container{
         <h3>Firebase & Cloud Solutions</h3>
         <p>Cloud-connected application features, authentication and database integrations.</p>
       </article>
-
     </div>
   </div>
 </section>
 
-<!-- PORTFOLIO -->
-
 <section class="section" id="work">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Our Portfolio</div>
       <h2>Explore Our <span class="gradient">Work</span></h2>
       <p>Selected digital products, applications and development projects.</p>
     </div>
 
-    <div class="categories" id="categoryFilters">
+    <div class="categories">
       <button class="category-btn active" data-filter="all">All Projects</button>
       <button class="category-btn" data-filter="apps">Mobile Apps</button>
       <button class="category-btn" data-filter="websites">Websites</button>
@@ -1123,183 +715,87 @@ footer .container{
       <button class="category-btn" data-filter="digital">Digital Products</button>
     </div>
 
-    <div class="work-grid" id="workGrid">
-
+    <div class="work-grid">
       <article class="work-card" data-category="apps digital">
-
-        <img
-          src="assets/images/apps/aegis-voice/poster.jpg"
-          alt="Aegis Voice App"
-        >
-
+        <img src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App">
         <div class="work-content">
           <small>Mobile App · Digital Product</small>
           <h3>Aegis Voice</h3>
-          <p>
-            Voice-activated emergency safety application
-            developed by EKALAVYU.
-          </p>
-          <a href="aegis-voice.html" class="btn btn-outline" style="margin-top:15px">
-            View Project ↗
-          </a>
+          <p>Voice-activated emergency safety application developed by EKALAVYU.</p>
+          <a href="aegis-voice.html" class="btn btn-outline" style="margin-top:15px">View Project ↗</a>
         </div>
-
       </article>
-
-      <!-- ADD YOUR FUTURE PROJECTS HERE -->
-
     </div>
   </div>
 </section>
-
-<!-- OTHER PROJECTS -->
 
 <section class="section other-projects" id="other-projects">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Our Digital Ecosystem</div>
       <h2>Our <span class="gradient">Other Projects</span></h2>
-      <p>
-        Explore more digital platforms and projects
-        associated with our technology journey.
-      </p>
+      <p>Explore more digital platforms and projects associated with our technology journey.</p>
     </div>
 
     <div class="other-grid">
-
-      <a
-        class="other-project"
-        href="https://digiprofiles.in/"
-        target="_blank"
-        rel="noopener"
-      >
+      <a class="other-project" href="https://digiprofiles.in/" target="_blank" rel="noopener">
         <div>
           <div class="project-label">Digital Platform</div>
           <h3>DigiProfiles</h3>
-          <p>
-            Explore DigiProfiles, our digital profile platform.
-          </p>
+          <p>Explore DigiProfiles, our digital profile platform.</p>
         </div>
-
-        <div class="project-link">
-          Visit DigiProfiles.in ↗
-        </div>
+        <div class="project-link">Visit DigiProfiles.in ↗</div>
       </a>
 
-      <a
-        class="other-project"
-        href="https://parshd.in/"
-        target="_blank"
-        rel="noopener"
-      >
+      <a class="other-project" href="https://parshd.in/" target="_blank" rel="noopener">
         <div>
-          <div class="project-label">Other Digital Project</div>
+          <div class="project-label">Digital Project</div>
           <h3>Parshd</h3>
-          <p>
-            Explore our Parshd digital project and platform.
-          </p>
+          <p>Explore our Parshd digital project and platform.</p>
         </div>
-
-        <div class="project-link">
-          Visit Parshd.in ↗
-        </div>
+        <div class="project-link">Visit Parshd.in ↗</div>
       </a>
-
     </div>
   </div>
 </section>
 
-<!-- AEGIS VOICE -->
-
 <section class="section aegis-section" id="aegis">
   <div class="container aegis-grid">
-
     <div>
-      <img
-        class="aegis-poster"
-        src="assets/images/apps/aegis-voice/poster.jpg"
-        alt="Aegis Voice Application Poster"
-      >
+      <img class="aegis-poster" src="assets/screenshots/app-poster.jpg" alt="Aegis Voice App Poster">
     </div>
 
     <div>
       <div class="eyebrow">Our Featured Innovation</div>
-
       <h2 style="font-size:clamp(34px,5vw,48px);margin:12px 0">
-        Aegis <span class="gradient">Voice</span>
+        Aegis <span class="gradient">Voice App</span>
       </h2>
 
       <p class="muted">
-        Aegis Voice is an emergency safety application developed
-        by EKALAVYU. The project focuses on voice-based emergency
-        activation and safety-oriented mobile technology.
+        Aegis Voice is an emergency safety application developed by EKALAVYU.
+        The project focuses on voice-based emergency activation and
+        safety-oriented mobile technology.
       </p>
 
       <div class="feature-grid">
-
-        <div class="feature">
-          <strong>Voice Activation</strong>
-          Voice-based trigger functionality
-        </div>
-
-        <div class="feature">
-          <strong>Emergency SOS</strong>
-          Emergency assistance workflow
-        </div>
-
-        <div class="feature">
-          <strong>Location</strong>
-          Location-related safety features
-        </div>
-
-        <div class="feature">
-          <strong>Emergency Contacts</strong>
-          Contact management
-        </div>
-
-        <div class="feature">
-          <strong>Evidence Security</strong>
-          Evidence-related functionality
-        </div>
-
-        <div class="feature">
-          <strong>Safety Technology</strong>
-          Digital safety platform
-        </div>
-
+        <div class="feature"><strong>Voice Activation</strong>Voice-based trigger functionality</div>
+        <div class="feature"><strong>Emergency SOS</strong>Emergency assistance workflow</div>
+        <div class="feature"><strong>Location</strong>Location-related safety features</div>
+        <div class="feature"><strong>Emergency Contacts</strong>Contact management</div>
+        <div class="feature"><strong>Evidence Security</strong>Evidence-related functionality</div>
+        <div class="feature"><strong>Safety Technology</strong>Digital safety platform</div>
       </div>
 
       <div class="hero-actions">
         <a href="aegis-voice.html" class="btn btn-primary">Explore Aegis Voice ↗</a>
         <a href="aegis-voice-help.html" class="btn btn-outline">App Help & Support</a>
       </div>
-
     </div>
   </div>
 </section>
-
-<!-- SCREENSHOTS -->
-
-<section class="section" id="screenshots">
-  <div class="container">
-
-    <div class="section-head">
-      <div class="eyebrow">Application Preview</div>
-      <h2>Aegis Voice <span class="gradient">Screenshots</span></h2>
-      <p>Explore the application interface and available screens.</p>
-    </div>
-
-    <div class="gallery" id="screenshotGallery"></div>
-
-  </div>
-</section>
-
-<!-- ACHIEVEMENTS -->
 
 <section class="section" id="achievements">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Recognition & Milestones</div>
       <h2>Our <span class="gradient">Achievements</span></h2>
@@ -1307,82 +803,46 @@ footer .container{
     </div>
 
     <div class="achievement-grid">
-
       <div class="achievement">
         <h3>iStart Rajasthan</h3>
         <p>EKALAVYU is registered with iStart Rajasthan.</p>
-
-        <img
-          src="assets/images/certificates/istart-registration.jpg"
-          alt="iStart Rajasthan Registration"
-          loading="lazy"
-        >
+        <img src="assets/certificates/istart-registration.jpg" alt="iStart Rajasthan Registration" loading="lazy">
       </div>
 
       <div class="achievement">
         <h3>Aegis Voice – Bronze Rating</h3>
-        <p>
-          Aegis Voice received a Bronze rating with 44%,
-          as shared by the startup.
-        </p>
-
-        <img
-          src="assets/images/certificates/qrate-bronze.jpg"
-          alt="Aegis Voice Bronze Rating"
-          loading="lazy"
-        >
+        <p>Aegis Voice received a Bronze rating with 44%, as shared by the startup.</p>
+        <img src="assets/certificates/qrate-bronze.jpg" alt="Aegis Voice Bronze Rating" loading="lazy">
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- PROJECT ENQUIRY -->
-
 <section class="section enquiry" id="enquiry">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Let's Build Something</div>
       <h2>Start Your <span class="gradient">Project</span></h2>
-      <p>
-        Share your idea or requirements.
-        We will receive your enquiry through WhatsApp.
-      </p>
+      <p>Share your idea or requirements. We will receive your enquiry through WhatsApp.</p>
     </div>
 
     <div class="enquiry-grid">
-
       <div>
-        <h3 style="font-size:25px;margin-bottom:12px">
-          Have a Digital Idea?
-        </h3>
-
+        <h3 style="font-size:25px;margin-bottom:12px">Have a Digital Idea?</h3>
         <p class="muted" style="font-size:14px">
           Tell us about your project. Whether it is a website,
           Android application, software or a digital product,
           share your requirements with us.
         </p>
 
-        <div class="info-row" style="margin-top:22px">
-          <span>01.</span> Choose your project category
-        </div>
-
-        <div class="info-row">
-          <span>02.</span> Describe your requirements
-        </div>
-
-        <div class="info-row">
-          <span>03.</span> Send your enquiry on WhatsApp
-        </div>
+        <div class="info-row" style="margin-top:22px"><span>01.</span> Choose your project category</div>
+        <div class="info-row"><span>02.</span> Describe your requirements</div>
+        <div class="info-row"><span>03.</span> Send your enquiry on WhatsApp</div>
       </div>
 
       <div class="panel">
-
         <form id="projectForm">
-
           <div class="form-grid">
-
             <div class="field">
               <label for="customerName">Your Name *</label>
               <input id="customerName" required placeholder="Enter your name">
@@ -1395,7 +855,6 @@ footer .container{
 
             <div class="field">
               <label for="projectCategory">Project Category *</label>
-
               <select id="projectCategory" required>
                 <option value="">Select category</option>
                 <option>Website Development</option>
@@ -1410,7 +869,6 @@ footer .container{
 
             <div class="field">
               <label for="projectBudget">Estimated Budget</label>
-
               <select id="projectBudget">
                 <option value="Not decided">Not decided</option>
                 <option>Below ₹5,000</option>
@@ -1423,49 +881,30 @@ footer .container{
 
             <div class="field full">
               <label for="projectDetails">Project Requirements *</label>
-              <textarea
-                id="projectDetails"
-                required
-                placeholder="Describe your idea or project requirements..."
-              ></textarea>
+              <textarea id="projectDetails" required placeholder="Describe your idea or project requirements..."></textarea>
             </div>
 
             <div class="field full">
-              <button class="btn btn-primary" type="submit">
-                Send Enquiry on WhatsApp ↗
-              </button>
+              <button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp ↗</button>
             </div>
-
           </div>
 
-          <p class="form-note">
-            Your enquiry will open in WhatsApp.
-            Please review and send the message there.
-          </p>
-
+          <p class="form-note">Your enquiry will open in WhatsApp. Please review and send the message there.</p>
         </form>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-
 <section class="section" id="contact">
   <div class="container">
-
     <div class="section-head">
       <div class="eyebrow">Connect With Us</div>
       <h2>Help & <span class="gradient">Contact</span></h2>
-      <p>
-        For project enquiries, development services and application
-        support, connect with us.
-      </p>
+      <p>For project enquiries, development services and application support, connect with us.</p>
     </div>
 
     <div class="contact-grid">
-
       <div class="panel">
         <h3>Contact Information</h3>
 
@@ -1480,8 +919,7 @@ footer .container{
         </div>
 
         <div class="contact-line">
-          <strong>📍 Location:</strong>
-          Pali, Rajasthan, India
+          <strong>📍 Location:</strong> Pali, Rajasthan, India
         </div>
 
         <div class="contact-line">
@@ -1491,251 +929,80 @@ footer .container{
         </div>
 
         <div class="contact-line">
-
-          <a
-            class="social-link"
-            href="https://www.instagram.com/opnora.web/"
-            target="_blank"
-            rel="noopener"
-          >
-
+          <a class="social-link" href="https://www.instagram.com/opnora.web/" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="3" y="3" width="18" height="18" rx="5"/>
               <circle cx="12" cy="12" r="4"/>
               <circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
             </svg>
-
             Instagram: @opnora.web ↗
-
           </a>
-
         </div>
-
       </div>
 
       <div class="panel">
         <h3>Help & Support</h3>
-
-        <p>
-          Need assistance with Aegis Voice or want to know
-          more about our digital products?
-        </p>
+        <p>Need assistance with Aegis Voice or want to know more about our digital products?</p>
 
         <div class="hero-actions">
-          <a href="aegis-voice-help.html" class="btn btn-primary">
-            Aegis Voice Help
-          </a>
-
-          <a href="aegis-voice-privacy-policy.html" class="btn btn-outline">
-            Privacy Policy
-          </a>
-
-          <a href="aegis-voice-delete-data.html" class="btn btn-outline">
-            Delete Account / Data
-          </a>
+          <a href="aegis-voice-help.html" class="btn btn-primary">Aegis Voice Help</a>
+          <a href="aegis-voice-privacy-policy.html" class="btn btn-outline">Privacy Policy</a>
+          <a href="aegis-voice-delete-data.html" class="btn btn-outline">Delete Account / Data</a>
         </div>
 
         <p style="margin-top:20px;font-size:12px">
           For general project enquiries, use the Project Enquiry form above.
         </p>
       </div>
-
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-
 <footer>
   <div class="container">
-
-    <span>
-      © <span id="year"></span>
-      EKALAVYU – DIGITAL YODHA. All Rights Reserved.
-    </span>
-
+    <span>© <span id="year"></span> EKALAVYU – DIGITAL YODHA. All Rights Reserved.</span>
     <span>Technology & Development · Pali, Rajasthan</span>
-
-    <span>
-      Powered by
-      <a href="https://opnora.com/" target="_blank" rel="noopener">
-        Opnora.com
-      </a>
-    </span>
-
+    <span>Powered by <a href="https://opnora.com/" target="_blank" rel="noopener">Opnora.com</a></span>
   </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
-
-<a
-  class="float-wa"
-  href="https://wa.me/918114434063"
-  target="_blank"
-  rel="noopener"
-  aria-label="Chat on WhatsApp"
->
-  ✆
-</a>
-
-<!-- IMAGE PREVIEW -->
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
-  <button id="closeLightbox" aria-label="Close image">×</button>
-  <img id="lightboxImage" src="" alt="Screenshot preview">
-</div>
+<a class="float-wa" href="https://wa.me/918114434063" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
 
 <script>
-
-/* ===================================
-   AEGIS VOICE SCREENSHOTS
-   Add unlimited screenshot entries.
-=================================== */
-
-const screenshots = [
-
-  {
-    image:"assets/images/apps/aegis-voice/screenshots/screenshot-1.jpg",
-    title:"Aegis Voice Dashboard",
-    description:"Main application dashboard."
-  },
-
-  {
-    image:"assets/images/apps/aegis-voice/screenshots/screenshot-2.jpg",
-    title:"Voice Activation",
-    description:"Voice activation interface."
-  },
-
-  {
-    image:"assets/images/apps/aegis-voice/screenshots/screenshot-3.jpg",
-    title:"Emergency SOS",
-    description:"Emergency assistance screen."
-  }
-
-  // Add more screenshots below.
-  // Example:
-  //
-  // {
-  //   image:"assets/images/apps/aegis-voice/screenshots/screenshot-4.jpg",
-  //   title:"Emergency Contacts",
-  //   description:"Manage emergency contacts."
-  // }
-
-];
-
-const gallery = document.getElementById("screenshotGallery");
-
-screenshots.forEach(shot => {
-
-  const card = document.createElement("article");
-  card.className = "shot";
-
-  const img = document.createElement("img");
-  img.src = shot.image;
-  img.alt = shot.title;
-  img.loading = "lazy";
-
-  img.addEventListener("click", () => {
-    document.getElementById("lightboxImage").src = shot.image;
-    document.getElementById("lightbox").style.display = "flex";
-  });
-
-  const info = document.createElement("div");
-  info.className = "shot-info";
-
-  const title = document.createElement("h3");
-  title.textContent = shot.title;
-
-  const description = document.createElement("p");
-  description.textContent = shot.description;
-
-  info.append(title,description);
-  card.append(img,info);
-
-  gallery.appendChild(card);
-
-});
-
-
 /* PORTFOLIO FILTER */
 
 document.querySelectorAll(".category-btn").forEach(button => {
-
   button.addEventListener("click", () => {
-
-    document.querySelectorAll(".category-btn")
-      .forEach(b => b.classList.remove("active"));
-
+    document.querySelectorAll(".category-btn").forEach(b => b.classList.remove("active"));
     button.classList.add("active");
 
     const filter = button.dataset.filter;
 
     document.querySelectorAll(".work-card").forEach(card => {
-
       const categories = card.dataset.category.split(" ");
-
       card.style.display =
-        filter === "all" || categories.includes(filter)
-        ? ""
-        : "none";
-
+        filter === "all" || categories.includes(filter) ? "" : "none";
     });
-
   });
-
 });
-
 
 /* MOBILE NAVIGATION */
 
 document.getElementById("menuBtn").addEventListener("click", () => {
-
   document.getElementById("navLinks").classList.toggle("show");
-
 });
 
 document.querySelectorAll(".navlinks a").forEach(link => {
-
   link.addEventListener("click", () => {
-
     document.getElementById("navLinks").classList.remove("show");
-
   });
-
 });
-
-
-/* IMAGE LIGHTBOX */
-
-document.getElementById("closeLightbox").addEventListener("click", () => {
-
-  document.getElementById("lightbox").style.display = "none";
-
-});
-
-document.getElementById("lightbox").addEventListener("click", event => {
-
-  if(event.target.id === "lightbox"){
-    event.currentTarget.style.display = "none";
-  }
-
-});
-
-document.addEventListener("keydown", event => {
-
-  if(event.key === "Escape"){
-    document.getElementById("lightbox").style.display = "none";
-  }
-
-});
-
 
 /* PROJECT ENQUIRY TO WHATSAPP */
 
 document.getElementById("projectForm").addEventListener("submit", event => {
-
   event.preventDefault();
 
   const name = document.getElementById("customerName").value.trim();
@@ -1759,20 +1026,13 @@ ${details}
 
 Please contact me regarding this project.`;
 
-  const url =
-    "https://wa.me/918114434063?text=" +
-    encodeURIComponent(message);
-
-  window.open(url,"_blank");
-
+  const url = "https://wa.me/918114434063?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
 });
-
 
 /* CURRENT YEAR */
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
